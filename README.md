@@ -15,59 +15,59 @@ The React Compiler is currently not compatible with SWC. See [this issue](https:
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
-```js
+`````js
 export default defineConfig([
   globalIgnores(['dist']),
   {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+    ````markdown
+    # IELTS Mastery Institute – Landing Page
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+    A modern, responsive landing experience for a fictional IELTS coaching institute, built with **React**, **Vite**, **Tailwind CSS v4**, and **Bootstrap 5.3**. The page highlights hero messaging, feature highlights, student testimonials, and contact details for prospective learners.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
+    ## 🚀 Tech stack
+
+    - React 19 with TypeScript (Vite)
+    - Tailwind CSS v4 (via `@tailwindcss/vite`)
+    - Bootstrap 5.3 (utility grid + components)
+    - Responsive design with fluid layouts, glassmorphism accents, and gradient highlights
+
+    ## 🛠️ Getting started
+
+    ```bash
+    npm install
+    npm run dev
+    ```
+
+    Open the dev server URL printed in the terminal (default: http://localhost:5173) to preview the page. Build for production with `npm run build` and preview the static output using `npm run preview`.
+
+    ## 💡 Design choices
+
+    - **Dual utility systems**: Tailwind drives fine-grained spacing, color, and modern effects while Bootstrap powers the grid, ratios, and badges.
+    - **Hero with social proof**: Large typography, gradient badge, and quick stats to build trust immediately.
+    - **Feature masonry**: Four glassmorphism cards emphasize the blended coaching approach.
+    - **Programs spotlight**: Mixed media section pairs a video embed with tiered program descriptions.
+    - **Testimonials carousel feel**: Three balanced cards with quotes and band scores for credibility.
+    - **Accessible palette**: High-contrast slate background with vibrant accent gradients to maintain readability.
+
+    ## 📦 Project structure
+
+    - `src/components/` – UI building blocks (Navbar, Hero, FeatureCard, Testimonials, Footer)
+    - `src/pages/HomePage.tsx` – Home layout composition and section data
+    - `src/index.css` – Tailwind base layers and bespoke utility styles
+
+    ## 📤 Publishing
+
+    To publish this project under your GitHub account:
+
+    ```bash
+    git init
+    git add .
+    git commit -m "feat: build IELTS institute landing page"
+    git remote add origin https://github.com/<your-username>/ielts-mastery-landing.git
+    git push -u origin main
+    ```
+
+    Replace `<your-username>` with your GitHub handle. Once pushed, share the repository URL wherever required.
+    ````
 ])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+`````
