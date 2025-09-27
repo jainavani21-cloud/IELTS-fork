@@ -10,9 +10,7 @@ const Footer = () => (
           </p>
         </div>
         <div className="col-6 col-lg-2">
-          <h4 className="h6 text-uppercase fw-semibold text-white/60">
-            Programs
-          </h4>
+          <h4 className="h6 text-uppercase fw-semibold text-black">Programs</h4>
           <ul className="list-unstyled text-white/70 mt-3 d-grid gap-2">
             <li>
               <a
@@ -41,9 +39,7 @@ const Footer = () => (
           </ul>
         </div>
         <div className="col-6 col-lg-3">
-          <h4 className="h6 text-uppercase fw-semibold text-white/60">
-            Contact
-          </h4>
+          <h4 className="h6 text-uppercase fw-semibold text-black">Contact</h4>
           <ul className="list-unstyled text-white/70 mt-3 d-grid gap-2">
             <li>Email: hello@ieltsmastery.io</li>
             <li>Phone: +44 20 1234 5678</li>
@@ -51,11 +47,11 @@ const Footer = () => (
           </ul>
         </div>
         <div className="col-lg-3">
-          <h4 className="h6 text-uppercase fw-semibold text-white/60">Visit</h4>
+          <h4 className="h6 text-uppercase fw-semibold text-black">Visit</h4>
           <p className="text-white/70 mt-3 mb-0">
             221B Academic Avenue,
             <br />
-            Canary Wharf, London E14 5AB
+            BKC Tower, Mumbai E14 5AB
           </p>
           <a
             href="mailto:hello@ieltsmastery.io"

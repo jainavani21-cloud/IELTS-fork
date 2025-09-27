@@ -9,14 +9,14 @@ const testimonials = [
   {
     quote:
       "Weekly mock tests felt exactly like the real exam. The mentors drilled in strategies tailored to my weak spots.",
-    name: "Liam Carter",
-    location: "Auckland, New Zealand",
-    score: "Band 7.5",
+    name: "Prajyot Shinde",
+    location: "Mumbai, India",
+    score: "Band 7.0",
   },
   {
     quote:
       "Loved the late-night speaking labs. Flexible timings let me balance work and prep effortlessly.",
-    name: "Sara Al-Farsi",
+    name: "Tejas Patil",
     location: "Dubai, UAE",
     score: "Band 8.5",
   },
