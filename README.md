@@ -20,3 +20,5 @@ npm run dev
 - **Glassmorphism accents**: Soft frosted cards highlight stats, features, and testimonials against a deep slate gradient background.
 - **Trust-driven storytelling**: Hero metrics, program highlights, and alumni testimonials appear above the fold to build credibility quickly.
 - **Mobile-first layout**: Sections stack gracefully on small screens with consistent spacing and touch-friendly buttons.
+
+![alt text](image.png)
